@@ -29,7 +29,7 @@ color:white;
 display:flex;
 justify-content:space-between;
 align-items:center;
-padding:15px 10%;
+padding:15 px 10 %;
 position:sticky;
 top:0;
 z-index:1000;
@@ -41,7 +41,7 @@ list-style:none;
 }
 
 nav ul li{
-margin-left:25px;
+margin-left:25 px;
 }
 
 nav a{
@@ -52,7 +52,7 @@ text-decoration:none;
 /* HERO */
 
 .hero{
-height:100vh;
+height:100 vh;
 background:url("https://images.unsplash.com/photo-1544735716-392fe2489ffa") center/cover no-repeat;
 display:flex;
 justify-content:center;
@@ -62,21 +62,21 @@ color:white;
 }
 
 .hero h1{
-font-size:60px;
-background:rgba(0,0,0,0.5);
-padding:20px 40px;
-border-radius:10px;
+font-size:60 px;
+background:r g b a (0,0,0,0.5);
+padding:20 px 40 px;
+border-radius:10 px;
 }
 
 /* SECTION */
 
 section{
-padding:80px 10%;
+padding:80 px 10 %;
 }
 
 section h2{
 text-align:center;
-margin-bottom:40px;
+margin-bottom:40 px;
 color:#0f5132;
 }
 
@@ -84,15 +84,15 @@ color:#0f5132;
 
 .grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
+grid-template-columns:repeat (auto-fit,minmax (250 px,1 fr));
+gap:25 px;
 }
 
 .card{
 background:white;
-border-radius:10px;
+border-radius:10 px;
 overflow:hidden;
-box-shadow:0 4px 12px rgba(0,0,0,0.2);
+box-shadow:0 4 px 12 px r g b a (0,0,0,0.2);
 transition:0.3s;
 }
 
